@@ -31,9 +31,9 @@ HTTP는 서버/클라이언트 모델을 따릅니다.
 ## URL (Uniform Resource Locator)
 - 인터넷 상의 자원의 위치
 - 특정 웹 서버의 특정 파일에 접근하기 위한 경로 혹은 주소
-![전송방식](https://github.com/yjkwon07/Front-End/blob/master/image/%EC%A0%84%EC%86%A1%EB%B0%A9%EC%8B%9D.JPG)
 
 ## HTTP (Hypertext Transfer Protocol)
+![전송방식](https://github.com/yjkwon07/Front-End/blob/master/image/%EC%A0%84%EC%86%A1%EB%B0%A9%EC%8B%9D.JPG)
 
 요청 메서드 : GET, PUT, POST, PUSH, OPTIONS 등의 요청 방식이 온다.
 
