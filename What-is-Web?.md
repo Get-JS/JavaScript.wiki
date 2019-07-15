@@ -31,7 +31,7 @@ HTTP는 서버/클라이언트 모델을 따릅니다.
 ## URL (Uniform Resource Locator)
 - 인터넷 상의 자원의 위치
 - 특정 웹 서버의 특정 파일에 접근하기 위한 경로 혹은 주소
-[전송방식]()
+![전송방식](https://github.com/yjkwon07/Front-End/blob/master/image/%EC%A0%84%EC%86%A1%EB%B0%A9%EC%8B%9D.JPG)
 
 ## HTTP (Hypertext Transfer Protocol)
 
@@ -55,10 +55,13 @@ HEAD : (HTTP)헤더 정보만 요청한다. 해당 자원이 존재하는지 혹
 OPTIONS : 웹서버가 지원하는 메서드의 종류를 요청한다.<BR>
 TRACE : 클라이언트의 요청을 그대로 반환한다. 예컨데 echo 서비스로 서버 상태를 확인하기 위한 목적으로 주로 사용한다.
 <BR>
-
-** https의 s는 security 보안이며 안전한 사이트라는것이 인증됬을때 발생합니다.
-이 https이란 프로토콜에서 사용하는 기법은 비대칭 기법이며 간단하게 원리를 설명하자면 클라이언트가 개인키를 가지고 데이터를 자신의 공개키와 함께 암호화 하여 웹서버에 요청하면 웹서버가 본인의 개인키와 클라이언트의 공개키를 가지고 암호를 해독하며 다시 응답을 할때도 웹서버의 공개키와 데이터를 암호화 하여 클라이언트의 개인키로 해독을 하는 방식으로 전송을 합니다.
-
+```txt
+https의 s는 security 보안이며 안전한 사이트라는것이 인증됬을때 발생합니다.
+이 https이란 프로토콜에서 사용하는 기법은 비대칭 기법이며 간단하게 원리를 설명하자면 
+클라이언트가 개인키를 가지고 데이터를 자신의 공개키와 함께 암호화 하여 웹서버에 요청하면 
+웹서버가 본인의 개인키와 클라이언트의 공개키를 가지고 암호를 해독하며 
+다시 응답을 할때도 웹서버의 공개키와 데이터를 암호화 하여 클라이언트의 개인키로 해독을 하는 방식으로 전송을 합니다.
+```
 # 3) 웹 Front-End 와 웹 Back-End
 핵심 개념
 - HTML
@@ -121,12 +124,13 @@ JavaScript가 그걸 해줍니다.
 ```javascript
 let aCardList = [];
 for (var i = 0; i < cardList.length; i++) {
- let str =`${cardList[i]}번째 카드`;
- let id = `list-${cardList[i]}`;
- aCardList.push(<li id={id} key={i} draggable='true' onDragStart={dragStart}> {str} </li>)
+  let str =`${cardList[i]}번째 카드`;
+  let id = `list-${cardList[i]}`;
+  aCardList.push(<li id={id} key={i} draggable='true' onDragStart={dragStart}> {str} </li>)
 }
 ```
 [JS_Study](https://github.com/nhn/fe.javascript)
+
 ## 백 엔드(Back-End)란?
 
 backend는 정보를 처리하고 저장하며, 요청에 따라 정보를 내려주는 역할을 한다. 가령 쇼핑몰이라면, 상품 정보를 가지고 있고, 주문을 받아서 저장하고, 사용자가 관심있어 하는 상품을 골라주는 역할이 back-End의 역할이다.
@@ -144,7 +148,10 @@ backend는 정보를 처리하고 저장하며, 요청에 따라 정보를 내�
 핵심 개념
 - Web Browser Rendering
 
-** 컴파일은 CPU가 알아들을 수 있는 machine code 또는 VM이 알아들을 수 있는 byte code 코드로 변환하는 단계를 말합니다. 따라서 파싱작업이 컴파일 작업이라고 하는 것은 잘못된 표현입니다. 
+```txt
+컴파일은 CPU가 알아들을 수 있는 machine code 또는 VM이 알아들을 수 있는 byte code 코드로 변환하는 단계를 말합니다. 
+따라서 파싱작업이 컴파일 작업이라고 하는 것은 잘못된 표현입니다. 
+```
 
 브라우저는 월드와이드웹(WWW)에서 정보를 검색, 표현하고 탐색하기 위한 소프트웨어입니다.
 
@@ -155,7 +162,7 @@ backend는 정보를 처리하고 저장하며, 요청에 따라 정보를 내�
 브라우저마다 서로 다른 엔진을 포함하고 있습니다.
 
 아래 그림이 대표적인 내용입니다.
-[엔진 과정]()
+![엔진 과정](https://github.com/yjkwon07/Front-End/blob/master/image/%EC%97%94%EC%A7%84%EA%B3%BC%EC%A0%95.JPG)
 
 사파리 브라우저에서 처리되는 webkit렌더링엔진의 처리과정
 [번역본](https://d2.naver.com/helloworld/59361)
@@ -295,26 +302,27 @@ JavaScript 코드는 body 태그 닫히기 전에 위치하는 것이 렌더링�
 ## 클라이언트/서버 구조
 
 클라이언트(Client)는 서비스(Service)를 제공하는 서버(Server)에게 정보를 요청하여 응답 받은 결과를 사용합니다.
-[클라이언트/서버 구조]()
+![클라이언트/서버 구조](https://github.com/yjkwon07/Front-End/blob/master/image/%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%84%9C%EB%B2%84%EA%B5%AC%EC%A1%B0.JPG)
 
 ## DBMS (DataBase Management System)
 
 다수의 사용자가 데이터베이스 내의 데이터에 접근할 수 있도록 해주는 소프트웨어입니다.
-[DBMS]()
+![DBMS](https://github.com/yjkwon07/Front-End/blob/master/image/DBMS.JPG)
 
 ## 미들웨어 (MiddleWare)
 
 클라이언트 쪽에 비즈니스 로직이 많을 경우, 클라이언트 관리(배포 등)로 인해 비용이 많이 발생하는 문제가 있습니다.
 
 비즈니스 로직을 클라이언트와 DBMS사이의 미들웨어 서버에서 동작하도록 함으로써 클라이언트는 입력과 출력만 담당하도록 합니다.
+![미들웨어](https://github.com/yjkwon07/Front-End/blob/master/image/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4.JPG)
 
 ## WAS (Web Application Server)
 WAS는 일종의 미들웨어로 웹 클라이언트(보통 웹 브라우저)의 요청 중 웹 애플리케이션이 동작하도록 지원하는 목적을 가집니다.
-[WAS]()
+![WAS](https://github.com/yjkwon07/Front-End/blob/master/image/WAS.JPG)
 
 ## 웹 서버 vs WAS
 - WAS도 보통 자체적으로 웹 서버 기능을 내장하고 있습니다.
 - 현재는 WAS가 가지고 있는 웹 서버도 정적인 콘텐츠를 처리하는 데 있어서 성능상 큰 차이가 없습니다.
 - 규모가 커질수록 웹 서버와 WAS를 분리합니다.
 - 자원 이용의 효율성 및 장애 극복, 배포 및 유지보수의 편의성을 위해 웹서버와 WAS를 대체로 분리합니다.
-[웹서버 vs WAS]()
+![웹서버 vs WAS](https://github.com/yjkwon07/Front-End/blob/master/image/%EC%9B%B9%EC%84%9C%EB%B2%84vsWAS.JPG)
