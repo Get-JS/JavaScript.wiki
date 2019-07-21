@@ -281,6 +281,22 @@ nth-of-type 과 nth-child 는 쉽게 생각하는 편이 좋습니다.
 반대로 div > li : nth-child(2) 는 div 안 자식들 중에 두번째를 찾는 것인데 두번째가 p 태그이므로 css 적용이 안되는 것입니다. 
 이것을 만약 적용하고 싶다면 3으로 바꿔주면 적용되는 것이지요
 ```
+## __링크와 관련된 가상 클래스 선택자__
+```
+:link - 방문한 적이 없는 링크
+:visited - 방문한 적이 있는 링크
+:hover - 마우스를 롤오버 했을 때 
+:active - 마우스를 클릭했을 때 
+
+위의 선택자는 순서대로 지정하는 것이 좋습니다. 특히 visited의 경우는 보안상의 이유로 아래와 같은 속성만 변경이 가능합니다. 
+
+- color
+- background-color
+- border-color
+- outline-color
+- The color parts of the fill and stroke properties
+
+```
 # 4) CSS 기본 Style 변경하기
 글자색, 배경색, 글꼴은 어떻게 바꾸는 것일까요?
 
