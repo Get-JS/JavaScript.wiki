@@ -122,7 +122,9 @@ internal과 external은 같은 우선순위를 가집니다.
 ```
 만약 css.css에서 div color를 blue로 주었다면, 뒤에 선언된 external방식의 css내용이 반영됩니다. 따라서 blue색깔로 나오겠죠. 
 
-즉 internal과 external은 같은 우선순위로 결정된다고 아셔야 합니다. inline > internal = external
+즉 internal과 external은 같은 우선순위로 결정된다고 아셔야 합니다. 
+
+__inline > internal == external__
 
 CSS는 여러가지 스타일정보를 기반으로 최종적으로 '경쟁'에 의해서 적절한 스타일이 반영된다는 점을 잘 기억해야 합니다.
 ```HTML
@@ -168,7 +170,7 @@ span (X)
 엘리먼트를 쉽고 빠르게 찾을 수 있는 CSS Selector 문법을 알아보겠습니다.
 ***
 핵심 개념
-- [CSS Selector](https://gist.github.com/magicznyleszek/809a69dd05e1d5f12d01)
+- [CSS Selector & pseudo class Selector](https://gist.github.com/magicznyleszek/809a69dd05e1d5f12d01)
 - id, class, tag selector
 - nth-child
 
