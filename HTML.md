@@ -19,6 +19,7 @@ HTML 태그는 많은 종류를 가지고 있고 각각의 쓰임새에 대한 �
 - 이미지
 - 목록
 - 제목
+
 anchor 태그, img 태그, ul/li 태그, heading 태그, p 태그 등이 자주 사용됩니다.
 
 그 밖에 가장 많이 사용하는 div태그가 있습니다.
@@ -77,6 +78,7 @@ div 태그는 block 엘리먼트라고 하는데 일반적인 영역을 표현�
 html태그는 레이아웃을 할 때도 그 의미에 맞는 것을 찾아 사용해야 검색도 더 잘되고, 가독성 있는 코드를 만들 수 있게 됩니다. 
 
 지금 언급된 태그들은 예를 들어 아래와 같은 화면으로 구성됩니다.
+
 ![HTML5 layout tag](https://github.com/yjkwon07/Front-End/blob/master/image/HTML5layout.JPG)
 
 # 3) HTML 구조설계
@@ -264,4 +266,4 @@ data 속성은 java script에서 활용할 목적의 데이터를 숨겨놓기 �
 
 'data-*' 형식으로 사용하며 jquery에서 접근하여 조회, 제어 등이 가능하다.
 ```
-[참고](https://auswendy.blog.me/221140343424)
+[data 속성 참고](https://auswendy.blog.me/221140343424)
