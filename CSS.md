@@ -465,6 +465,7 @@ top / left / right / bottom로 설정합니다.
 
 ### 4. fixed는 viewport(전체화면) 좌측, 맨 위를 기준으로 동작합니다.
 
+[code](https://jsbin.com/vegowut/edit?html,css,output)
 ## 엘리먼트가 배치되는 방식 (margin:10px)
 
 margin으로 배치가 달라질 수 있습니다.
@@ -483,6 +484,7 @@ float 속성으로 원래 flow에서 벗어날 수 있고 둥둥 떠다닐 수 �
 
 float의 속성은 이런 특이성 때문에 웹사이트의 전체 레이아웃 배치에서 유용하게 활용됩니다.
 
+[code](https://jsbin.com/cutivij/2/edit?html,css,output)
 ## 엘리먼트가 배치되는 방식 (box-model)
 
 블록 엘리먼트의 경우 box의 크기와 간격에 관한 속성으로 배치를 추가 결정합니다.
@@ -505,7 +507,21 @@ padding 속성을 늘리면 엘리먼트의 크기가 달라질 수 있습니다
 box-sizing 속성으로 이를 컨트롤 할 수 있습니다.
 
 box-sizing 속성을 border-box로 설정하면 엘리먼트의 크기를 고정하면서 padding 값만 늘릴 수 있습니다.
-
+```css
+div {
+  width:100px;
+  height:100px;
+  border:1px solid red;
+  padding: 50px;
+  font-size:0.8em;
+}
+.box-content {
+  box-sizing:content-box;
+}
+.box-border {
+  box-sizing:border-box;
+}
+```
 ## layout 구현방법은?
 
 전체 레이아웃은 float를 잘 사용해서 2단, 3단 컬럼 배치를 구현합니다.
@@ -517,5 +533,8 @@ box-sizing 속성을 border-box로 설정하면 엘리먼트의 크기를 고정
 네비게이션과 같은 엘리먼트는 block 엘리먼트를 inline-block으로 변경해서 가로로 배치하기도 합니다.
 
 엘리먼트안의 텍스트의 간격과 다른 엘리먼트간의 간격은 padding과 margin 속성을 잘 활용해서 위치시킵니다.
+
 [참고](https://thrillfighter.tistory.com/480)
+
 [참고](http://www.tcpschool.com/css/css_position_display)
+
