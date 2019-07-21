@@ -463,7 +463,7 @@ top / left / right / bottom 으로 설정합니다.
 
 top / left / right / bottom로 설정합니다.
 
-### 4 fixed는 viewport(전체화면) 좌측, 맨 위를 기준으로 동작합니다.
+### 4. fixed는 viewport(전체화면) 좌측, 맨 위를 기준으로 동작합니다.
 
 ## 엘리먼트가 배치되는 방식 (margin:10px)
 
