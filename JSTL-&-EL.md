@@ -1,4 +1,4 @@
-#### EL(Expression Language)
+### EL(Expression Language)
 표현 언어란? 표현 언어(Expression Language)는 값을 표현하는 데 사용되는 스크립트 언어로서 JSP의 기본 문법을 보완하는 역할을 한다.
 jsp에서 표현식을 이용해 값을 출력할 때 변수의 값이 null이면 화면에 null이 출력되었습니다.
 이 경우 null인지를 check한 후 null이면 아무것도 없는 문자열을 출력해야 하는 등 불편한 과정을 거쳐야 합니다.
@@ -75,3 +75,74 @@ else return false
  
 ##### 표현 언어 비활성화 : JSP에 명시하기
 <%@ page isELIgnored = "true" %>
+
+```jsp
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%
+    pageContext.setAttribute("p1", "page scope value");
+    request.setAttribute("r1", "request scope value");
+    session.setAttribute("s1", "session scope value");
+    application.setAttribute("a1", "application scope value");
+%>    
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+pageContext.getAttribute("p1") : ${pageScope.p1 }<br>
+request.getAttribute("r1") : ${requestScope.r1 }<br>
+session.getAttribute("s1") : ${sessionScope.s1 }<br>
+application.getAttribute("a1") : ${applicationScope.a1 }<br>
+<br><br>
+pageContext.getAttribute("p1") : ${p1 }<br>
+request.getAttribute("r1") : ${r1 }<br>
+session.getAttribute("s1") : ${s1 }<br>
+application.getAttribute("a1") : ${a1 }<br>
+
+</body>
+</html>
+```
+
+```jsp
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%
+    request.setAttribute("k", 10);
+    request.setAttribute("m", true);
+%>    
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+k : ${k } <br>
+k + 5 : ${ k + 5 } <br>
+k - 5 : ${ k - 5 } <br>
+k * 5 : ${ k * 5 } <br>
+k / 5 : ${ k div 5 } <br>
+
+
+k : ${k }<br>
+m : ${m }<br>
+k > 5 : ${ k > 5 } <br>
+k < 5 : ${ k < 5 } <br>
+k <= 10 : ${ k <= 10} <br>
+k >= 10 : ${ k >= 10 } <br>
+m : ${ m } <br>
+!m : ${ !m } <br>
+
+</body>
+</html>
+```
+
+Q: EL문법을 사용하면서 ${k+5} 와 같은 문자열을 그대로 출력하는 방법은 없나요?
+A: ${ "${ k + 5 }" } 와 같이 표기하면 됩니다!
+
+
+### JSTL
+
