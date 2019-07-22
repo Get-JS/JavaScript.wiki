@@ -177,3 +177,16 @@ java 코드를 없애고 태그 형태로 표현한다.
 ```
 
 #### 코어태그: 변수 지원 태그 - 프로퍼티, 맵의 처리
+<c:set target="${some}" property="propertyName" value="anyValue"/>
+#### 코어 태그: 흐름제어 태그
+<c:if test="조건">
+ex) <c:if test="${n == 0}">
+
+<c:choose>
+    <c:when test="${score >=90 }">
+어쩌고저쩌고
+ </c:when>
+ <c:otherwise>
+    F학점입니다.
+    </c:otherwise>   
+</c:choose>
