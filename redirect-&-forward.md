@@ -24,6 +24,7 @@ redirect는 클라이언트가 요청했던 url과 결과 url이 달라진다.
 forward는 클라이언트가 한 번 요청했을 때 만들어졌던 요청, 응답 객체가 그대로 유지된다.
 
 ```java
+//front
  protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
             
             int diceValue = (int)(Math.random() * 6) + 1; 
@@ -32,7 +33,7 @@ forward는 클라이언트가 한 번 요청했을 때 만들어졌던 요청, �
             RequestDispatcher requestDispatehcer = request.getRequestDispatcher("/next");
             requestDispatehcer.forward(request, response);
     }
-
+//next
  protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         response.setContentType("text/html");
         PrintWriter out = response.getWriter();
@@ -48,4 +49,53 @@ forward는 클라이언트가 한 번 요청했을 때 만들어졌던 요청, �
         out.println("</body>");
         out.println("</html>");
     }
+```
+
+QUIZ>서블릿은 프로그램 로직을 개발하기에 편리하지만, HTML 태그를 출력하기엔 불편합니다. JSP는 프로그램 로직을 개발하기는 좀 불편하지만, HTML 태그를 출력하기엔 편리합니다. 서블릿과 JSP는 서로 장단점이 반대입니다. 포워드를 이용해서 이러한 단점을 해결하고 싶습니다. 어떻게 해야 할까요?
+ANSWER>servlet으로 request요청을 보내고 응답처리를 jsp 로 데이타를 가공하여 만들거나 페이지를 만드는 것이죠. Servlet의 service에는 프로그램이 실행되는 로직을 작성하여 forward URL을 JSP의 URL로 넘겨주어서 JSP로 편하게 HTML을 작성하고 서블릿에서 받은 request와 response를 이용하여 getAttribute 하면 데이터를 처리하는 부분과 문서의 구조부분을 나누어서 작성할 수 있어서 구조적으로 편할것같습니다.
+
+
+#### Servlet과 jsp 연동
+서블릿과 JSP는 서로 상호 보완적인 관계를 가지고 있습니다.
+서블릿은 로직을 구현하기에 알맞지만, HTML을 출력하기엔 불편합니다.
+JSP는 로직을 구현하는 것은 불편하지만 HTML을 출력하기엔 편리합니다.
+이러한 서블릿과 JSP를 좀 더 잘 사용하기 위해서 forward가 사용되는 경우가 많습니다.
+이번 시간엔 서블릿과 JSP의 연동에 대해 알아보도록 하겠습니다.
+
+Servlet과 JSP연동
+* Servlet은 프로그램 로직이 수행되기에 유리하다. IDE 등에서 지원을 좀 더 잘해준다.
+* JSP는 결과를 출력하기에 Servlet보다 유리하다. 필요한 html문을 그냥 입력하면 됨.
+* 프로그램 로직 수행은 Servlet에서, 결과 출력은 JSP에서 하는 것이 유리하다.
+* Servlet과 JSP의 장단점을 해결하기 위해서 Servlet에서 프로그램 로직이 수행되고, 그 결과를 JSP에게 포워딩하는 방법이 사용되게 되었다. 이를 Servlet과 JSP연동이라고 한다.
+
+JSP에서는 되도록 Java를 줄이는게 좋다. -> EL, JSTL을 쓴다.
+
+```java
+  protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+        int v1 = (int)(Math.random() * 100) + 1;
+        int v2 = (int)(Math.random() * 100) + 1;
+        int result = v1 + v2;
+        
+        request.setAttribute("v1", v1);
+        request.setAttribute("v2", v2);
+        request.setAttribute("result", result);
+        
+        RequestDispatcher requestDispatcher = request.getRequestDispatcher("/result.jsp");
+        requestDispatcher.forward(request, response);
+    }
+```
+
+```jsp
+EL표기법으로 출력합니다.<br>
+얘는 알아서 값을 자기가 갖고 옵니다. <br>
+${v1} + ${v2} = ${result} <br><br>
+
+스클립틀릿과 표현식을 이용해 출력합니다.<br>
+<%
+    int v1 = (int)request.getAttribute("v1");
+    int v2 = (int)request.getAttribute("v2");
+    int result = (int)request.getAttribute("result");
+%>
+
+<%=v1%> + <%=v2 %> = <%=result %>
 ```
