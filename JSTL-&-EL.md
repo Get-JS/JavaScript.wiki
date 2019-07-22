@@ -147,6 +147,33 @@ A: ${ "${ k + 5 }" } 와 같이 표기하면 됩니다!
 ### JSTL(JSP Standard Tag Library)
 **JSP 페이지에서 조건문 처리, 반복문 처리 등을 html tag형태로 작성할 수 있게 도와줍니다.**
 java 코드를 없애고 태그 형태로 표현한다.
+결과만을 출력하고자 할 때 java를 쓰는 것보다 좋은 선택이 될 수 있다.
 
+코어 라이브러리 접두어: c, 옆에 uri까지 써줘야 한다.
 
+#### 코어 태그: 변수 지원 태그 - set, remove
 
+```jsp
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %> 
+<c:set var="value1" scope="request" value="kang"/>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+성 : ${value1} <br>
+
+<c:remove var="value1" scope="request"/>
+
+성 : ${value1 }
+</body>
+</html>
+```
+
+#### 코어태그: 변수 지원 태그 - 프로퍼티, 맵의 처리
