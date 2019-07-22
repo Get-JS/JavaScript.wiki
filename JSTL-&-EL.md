@@ -64,9 +64,9 @@ else return false
 ##### 연산자 우선순위
 * [] .
 * ()
-* - (단일) not ! empty
-* * / div % mod
-* + -
+* "-" (단일) not ! empty
+* "* /" div % mod
+* "+ -"
 * "< > <= >=" lt gt le ge
 * == != eq ne
 * && and
