@@ -15,10 +15,37 @@
 #### forward
 WAS의 서블릿이나 JSP가 요청을 받은 후 그 요청을 처리하다가, 추가적인 처리를 같은 웹 어플리케이션안에 포함된 다른 서블릿이나 JSP에게 위임하는 경우가 있습니다. 이렇게 위임하는 것을 포워드(forward)라고 합니다.
 1. 웹 브라우저에서 Servlet1에게 요청을 보냄
-2. Servlet1은 요청을 처리한 후, 그 결과를 HttpServletRequest에 저장
+2. Servlet1은 요청을 처리한 후, 그 결과를 HttpServletRequest에 저장 (들어왔던 요청이 응답이 나갈때까지 없어지지 않기 때문)
 3. Servlet1은 결과가 저장된 HttpServletRequest와 응답을 위한 HttpServletResponse를 같은 웹 어플리케이션 안에 있는 Servlet2에게 전송(forward)
 4. Servlet2는 Servlet1으로 부터 받은 HttpServletRequest와 HttpServletResponse를 이용하여 요청을 처리한 후 웹 브라우저에게 결과를 전송
 
 * forward와 redirect 비교
 redirect는 클라이언트가 요청했던 url과 결과 url이 달라진다.
 forward는 클라이언트가 한 번 요청했을 때 만들어졌던 요청, 응답 객체가 그대로 유지된다.
+
+```java
+ protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+            
+            int diceValue = (int)(Math.random() * 6) + 1; 
+            request.setAttribute("dice", diceValue);
+            
+            RequestDispatcher requestDispatehcer = request.getRequestDispatcher("/next");
+            requestDispatehcer.forward(request, response);
+    }
+
+ protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+        response.setContentType("text/html");
+        PrintWriter out = response.getWriter();
+        out.println("<html>");
+        out.println("<head><title>form</title></head>");
+        out.println("<body>");
+
+        int dice = (Integer)request.getAttribute("dice");
+        out.println("dice : " + dice);
+        for(int i = 0; i < dice; i++) {
+            out.print("<br>hello");
+        }
+        out.println("</body>");
+        out.println("</html>");
+    }
+```
