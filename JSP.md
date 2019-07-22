@@ -29,7 +29,7 @@ _jspService() 메소드 안에 jsp 파일의 내용이 변환되어 들어간다
 
 <%!: Service 메소드 바깥에 만들어진다.
 
-####JSP 라이프사이클
+#### JSP 라이프사이클
 1. Translation of JSP to Servlet code.
 2. Compilation of Servlet to bytecode.
 3. Loading Servlet class.
@@ -38,7 +38,7 @@ _jspService() 메소드 안에 jsp 파일의 내용이 변환되어 들어간다
 6. Request Processing by calling _jspService() method
 7. Destroying by calling jspDestroy() method
 
-####스크립트 요소
+#### 스크립트 요소
 - 선언문 <%! %> JSP 페이지 내에서 필요한 멤버변수나 메소드가 필요할 때 선언해 사용하는 요소
 - 스크립트릿 <% %> 주로 프로그래밍의 로직을 기술할 때 사용
 - 표현식 <%= %> JSP 페이지에서 웹 브라우저에 출력할 부분을 표현 (즉, 화면에 출력하기 위한 것)
