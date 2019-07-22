@@ -342,9 +342,83 @@ transition
     }
 ```
 
-```css
-
-```
 [goJsBin](https://jsbin.com/duzokam/1/edit?html,css,output)
-# 7. 유지보수
 
+[goJsBin](https://jsbin.com/jofixir/2/edit?html,css,js,output)
+
+[transition timming function 만들기](https://matthewlein.com/tools/ceaser)
+
+# 7. 유지보수
+유지하고 보수하는 것이 편리하지 못하면 디자인을 과감하게 전개하는 것은 어려운 일입니다. 따라서 일정한 규모의 사이트가 되면 유지보수를 효율적으로 해서 프로젝트의 복잡도를 낮추는 것은 정말 중요한 일이 됩니다. 여기서는 대규모의 CSS 시스템을 구축할 때 필요한 여러가지 테크닉들을 알아봅니다. 
+
+## 7-1 link와 import
+똑같은 CSS를 적용해야 하는 웹페이지가 1000개가 있을 때 CSS의 내용이 바뀌었다면 어떻게 해야할까요? 아마 천개의 웹페이지를 모두 수정해야 할 것입니다. 이것은 CSS의 수정을 소극적으로 만들고 그것은 곧 아름다움을 억압하는 암담한 장애물이 될 것입니다. 여기서는 이런 문제를 근본적으로 해결할 수 있는 방법인 link 태그와 @import에 대해서 알아봅니다. 
+
+외부로 파일을 빼는 방법은 크게 두가지입니다. 
+
+1. <link rel="stylesheet" href="style.css">
+2. <style>@import url("style.css")</style>
+
+```HTML
+<!doctype html>
+<html>
+<head>
+<!--    <link rel="stylesheet" href="style.css">-->
+    <style>
+        @import url("style.css")
+    </style>
+</head>
+<body>
+    <h1>page2</h1>
+</body>
+</html>
+```
+
+```css
+h1{
+    color:red;
+}
+```
+
+## 7-2. 코드 정량화(minify)
+CSS는 네트워크를 통해서 전송됩니다. 자연스럽게 CSS의 크기가 커지면 컨텐츠의 생산자와 소비자 모두에게 손해입니다. 코드의 크기를 줄이는 것을 통해서 이런 문제를 완화해주는 도구가 minify 도구입니다. 여기서는 코드를 경량화하는 방법을 알아보겠습니다.
+
+[http://adamburgess.github.io/clean-css-online/](http://adam.id.au/clean-css-online/)
+
+[clen-css](https://github.com/jakubpawlowicz/clean-css)
+```
+clean-css랑 clean-css-cli 로 나뉘었다.
+clean-css-cli 설치
+```
+
+## 7-3. CSS 뛰어넘기 (preprocessor)
+CSS는 뛰어난 언어입니다. 하지만 CSS가 모든 면에서 좋을수는 없습니다.  그래서 어떤 이들은 CSS에 편리한 기능을 더한 새로운 언어를 만들고 이 언어에 따라서 작성한 코드를 어떤 프로그램으로 실행시키면 결과적으로 CSS를 만들어주는 도구들을 개발했는데요. 이런 도구를 preprocessor이라고 합니다. 여기서는 이런 도구들의 개념과 간단한 사용법을 알아봅니다. 
+
+아래는 대표적인 preprocessor들입니다
+
+[http://lesscss.org/](http://lesscss.org/) (온라인 변환기)
+
+[http://sass-lang.com/](http://sass-lang.com/)
+
+[https://csspre.com/compile/](https://csspre.com/compile/) (온라인 변환기)
+
+아래는 이런 도구들에 대해서 비교한 사이트입니다. 
+
+[https://csspre.com/compile/](https://csspre.com/compile/)
+
+### 7-3-1. preprocessor란 무엇일까?
+1. 네이스팅 기능
+
+# 8. library
+라이브러리(library)는 도서관이라는 뜻입니다. 도서관이란 어떤 공간인가요? 공용으로 책을 공유하는 공간/체계를 우리는 도서관이라고 부릅니다. 소프트웨어에서 라이브러리는 도서관의 이런 역할을 비유로 채택한 것입니다. 즉 많은 곳에서 공통적으로 사용될 수 있는 코드를 부품화한 것이 라이브러리입니다. CSS에도 이런 라이브러리가 많습니다. 여기서는 중요한 라이브러리들의 사용법을 알아봅니다.
+
+## 8-1. fontello
+딩벳폰트는 폰트 대신 어떤 문자에 해당하는 이미지로 이루어진 폰트를 의미합니다. fontello는 딩벳이나 아이콘을 폰트로 제공하는 여러 서비스를 모아둔 서비스입니다. 특히 SVG 파일을 업로드하면 폰트로 만들어주기도 합니다. 
+
+[egoing](https://opentutorials.org/module/2367/13511)
+
+[fontawesome.com](https://fontawesome.com/)
+
+[http://fontello.com/](fontello.com)
+
+[thenounproject.com](https://thenounproject.com/)
