@@ -101,11 +101,12 @@ monospace (고정폭)
 [__고정폭과 가변폭__](https://opentutorials.org/module/2367/13362)
 
 ## 2-7. 웹폰트
+[egoing](https://www.opentutorials.org/course/2418/13372)
 
 # 3. 조화
 ## 3-1. 상속(inheritance)
 ### 3-1-1. 상속을 하는 속성과 하지 않는 속성
-[w3](https://www.w3.org/TR/CSS21/propidx.html)
+[www.w3.org](https://www.w3.org/TR/CSS21/propidx.html)
 
 ## 3-2. stylish
 [stylish](https://userstyles.org/)
@@ -163,7 +164,7 @@ __1. relative__
 
 - 부모를 기준으로해서 위치가 정해진다.
  
-[relative](https://jsbin.com/edit?html,css,output)
+[relative](https://jsbin.com/zikosaj/2/edit?html,css,output)
 
 __2. absolute__
 
@@ -276,10 +277,12 @@ img {
 배경 그래픽 간의 블랜드 효과
 ## 5-3-2. mix-blend-mode
 컨텐트와 배경 사이의 블랜드 효과 
+
 [codepen.io 블랜드 예제](https://codepen.io/search/pens?q=blend&page=1&order=popularity&depth=everything)
 
 ## 5-4. 변형(transform)
 transform은 엘리먼트의 크기, 위치, 모양을 변경하는 속성입니다. 
+
 [egoing](https://opentutorials.org/module/2367/13684)
 
 [MDN_transform
