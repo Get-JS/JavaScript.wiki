@@ -14,6 +14,12 @@
 
 [비교](https://github.com/yjkwon07/Front-End/wiki/JavaScript#3-%EB%B9%84%EA%B5%90)
 
+[객체(Object)](https://github.com/yjkwon07/Front-End/wiki/JavaScript#6-%EA%B0%9D%EC%B2%B4object)
+- 객체의 생성
+- 순서 vs 순서가 없는
+- grouping
+- this??
+
 [함수](https://github.com/yjkwon07/Front-End/wiki/JavaScript#4-%ED%95%A8%EC%88%98)
 
 [배열](https://github.com/yjkwon07/Front-End/wiki/JavaScript#5-%EB%B0%B0%EC%97%B4)
@@ -21,12 +27,6 @@
 - 추가
 - 제거
 - 정렬
-
-[객체(Object)](https://github.com/yjkwon07/Front-End/wiki/JavaScript#6-%EA%B0%9D%EC%B2%B4object)
-- 객체의 생성
-- 순서 vs 순서가 없는
-- grouping
-- this??
 
 [모듈](https://github.com/yjkwon07/Front-End/wiki/JavaScript#7-%EB%AA%A8%EB%93%88)
 - 모듈이란
