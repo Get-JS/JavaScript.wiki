@@ -4,6 +4,38 @@
 - JS 
 모든 내용은 부스트코스의 내용을 참조 하였습니다.
 # JavaScript
+
+## CH1. Basic 👍 
+[JavaScript](https://github.com/yjkwon07/Front-End/wiki/JavaScript#1-javascript)
+
+[Data type](https://github.com/yjkwon07/Front-End/wiki/JavaScript#2-data-type)
+
+- 기본 자료형 (Primitive)
+
+[비교](https://github.com/yjkwon07/Front-End/wiki/JavaScript#3-%EB%B9%84%EA%B5%90)
+
+[함수](https://github.com/yjkwon07/Front-End/wiki/JavaScript#4-%ED%95%A8%EC%88%98)
+
+[배열](https://github.com/yjkwon07/Front-End/wiki/JavaScript#5-%EB%B0%B0%EC%97%B4)
+
+- 추가
+- 제거
+- 정렬
+
+[객체(Object)](https://github.com/yjkwon07/Front-End/wiki/JavaScript#6-%EA%B0%9D%EC%B2%B4object)
+- 객체의 생성
+- 순서 vs 순서가 없는
+- grouping
+- this??
+
+[모듈](https://github.com/yjkwon07/Front-End/wiki/JavaScript#7-%EB%AA%A8%EB%93%88)
+- 모듈이란
+- 모듈의 사용
+- Node.js에서의 모듈의 로드
+- 라이브러리
+
+## CH2. 함수지향 👍
+
 ## 자바스크립트 API 문서
 [egoing_자바스크립트 사전](https://opentutorials.org/course/50)
 
