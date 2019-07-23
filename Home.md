@@ -36,6 +36,9 @@
 
 ## CH2. 함수지향 👍
 
+## 기본 개념📝
+[라이브러리, 모듈, 프레임워크](https://github.com/yjkwon07/Front-End/wiki/Module,-Library,-FrameWork)
+
 ## 자바스크립트 API 문서
 [egoing_자바스크립트 사전](https://opentutorials.org/course/50)
 
