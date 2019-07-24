@@ -3,7 +3,17 @@
 - CSS
 - JS 
 모든 내용은 부스트코스의 내용을 참조 하였습니다.
-# JavaScript
+
+# JavaScript 👨‍🏫 # 
+모든 내용은 기본에서 시작하여 기본으로 끝난다 ✈️ 
+
+즉, 더 고급진 내용은 개발 이슈에서 찾아보기!!! 🗻 
+
+전반적인 JS문법을 다뤘으며, ES6의 기본 문법들을 다루었다.
+
+모든 내용은 생활코딩, 인프런을 다룬 내용들이다. 
+
+__Thank you~~~ egoing~~~__
 
 ## CH1. Basic 👍 
 [JavaScript](https://github.com/yjkwon07/Front-End/wiki/JavaScript#1-javascript)
