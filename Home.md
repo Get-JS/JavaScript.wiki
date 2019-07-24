@@ -57,6 +57,8 @@
 
 [Google Apps Script API](https://developers.google.com/apps-script/reference/spreadsheet/auto-fill-series)
 
+## 자바스크립트 33가지 개념 😈 
+[자바스크립트 33가지 개념](https://velog.io/@jakeseo_me/series/33conceptsofjavascript)
 
 # 도움
 [부스트코스](https://www.edwith.org/boostcourse-web)
