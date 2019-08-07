@@ -88,6 +88,7 @@ concat(['f', 'g']) : 인자로 전달된 값을 추가하는 명령이다.
 unshift('z') : 인자로 전달한 값을 배열의 첫번째 원소로 추가하고 배열의 기존 값들의 색인을 1씩 증가시킨다.
 ```
 ## 6-2. 제거
+[__splice__](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 ```
 splice(2, 0, 'B') : 첫번째 인자에 해당하는 원소부터 두번째 인자에 해당하는 원소의 숫자만큼의 값을 배열로부터 제거한 후에 리턴한다.
 그리고 세번째 인자부터 전달된 인자들을 첫번째 인자의 원소 뒤에 추가한다.
