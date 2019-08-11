@@ -7,7 +7,7 @@
 [CSS3](https://github.com/yjkwon07/Front-End/wiki/CSS3)
 
 # CSS 문서
-[egoing_CSS사전](https://opentutorials.org/course/718/3798)
+[CSS사전](https://opentutorials.org/course/718/3798)
 
 # JavaScript   
 모든 내용은 기본에서 시작하여 기본으로 끝난다 ✈️ 
