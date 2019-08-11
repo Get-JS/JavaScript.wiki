@@ -23,6 +23,7 @@
 [함수지향](https://github.com/yjkwon07/Front-End/wiki#ch2-%ED%95%A8%EC%88%98%EC%A7%80%ED%96%A5-)
 
 [객체지향](https://github.com/yjkwon07/Front-End/wiki#ch3-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-)
+
 __Thank you~~~ egoing~~~__
 
 ## CH1. Basic 👍 
