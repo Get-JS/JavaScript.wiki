@@ -1,8 +1,3 @@
-# Front-End
-- HTML
-- CSS
-- JS 
-
 # CSS 
 ## CSS_Basic 👍 
 [CSS_Basic](https://github.com/yjkwon07/Front-End/wiki/CSS#5-element%EA%B0%80-%EB%B0%B0%EC%B9%98%EB%90%98%EB%8A%94-%EB%B0%A9%EB%B2%95css-layout)
