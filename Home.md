@@ -24,6 +24,8 @@
 
 [객체지향](https://github.com/yjkwon07/Front-End/wiki#ch3-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-)
 
+[기본개념](https://github.com/yjkwon07/Front-End/wiki#%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
+
 __Thank you~~~ egoing~~~__
 
 ## CH1. Basic 👍 
