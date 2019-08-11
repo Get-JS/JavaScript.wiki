@@ -17,6 +17,7 @@
 전반적인 JS문법을 다뤘으며, ES6의 기본 문법들을 다루었다.
 
 모든 내용은 생활코딩, 인프런을 다룬 내용들이다. 
+
 [Basic](https://github.com/yjkwon07/Front-End/wiki#ch1-basic-)
 
 [함수지향](https://github.com/yjkwon07/Front-End/wiki#ch2-%ED%95%A8%EC%88%98%EC%A7%80%ED%96%A5-)
