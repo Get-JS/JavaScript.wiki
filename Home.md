@@ -125,6 +125,10 @@ __Thank you~~~ egoing~~~__
 ## 기본 개념📝
 [라이브러리, 모듈, 프레임워크](https://github.com/yjkwon07/Front-End/wiki/Module,-Library,-FrameWork)
 
+[프로토타입(prototype) 이해](http://www.nextree.co.kr/p7323/)
+
+[코드로 보는 프로토타입 이해](http://insanehong.kr/post/javascript-prototype/)
+
 ## 자바스크립트 API 문서
 [egoing_자바스크립트 사전](https://opentutorials.org/course/50)
 
