@@ -153,4 +153,4 @@ __Thank you~~~ egoing~~~__
 [자바스크립트 33가지 개념](https://velog.io/@jakeseo_me/series/33conceptsofjavascript)
 
 # 도움
-[부스트코스](https://www.edwith.org/boostcourse-web)
+__egoing__
