@@ -1,3 +1,4 @@
+# Front World 👶
 # CSS 
 ## CSS_Basic 👍 
 [CSS_Basic](https://github.com/yjkwon07/Front-End/wiki/CSS#5-element%EA%B0%80-%EB%B0%B0%EC%B9%98%EB%90%98%EB%8A%94-%EB%B0%A9%EB%B2%95css-layout)
@@ -8,7 +9,7 @@
 # CSS 문서
 [egoing_CSS사전](https://opentutorials.org/course/718/3798)
 
-# JavaScript 👶  
+# JavaScript   
 모든 내용은 기본에서 시작하여 기본으로 끝난다 ✈️ 
 
 즉, 더 고급진 내용은 개발 이슈에서 찾아보기!!! 🗻 
@@ -16,7 +17,9 @@
 전반적인 JS문법을 다뤘으며, ES6의 기본 문법들을 다루었다.
 
 모든 내용은 생활코딩, 인프런을 다룬 내용들이다. 
-
+[Basic](https://github.com/yjkwon07/Front-End/wiki#ch1-basic-)
+[함수지향](https://github.com/yjkwon07/Front-End/wiki#ch2-%ED%95%A8%EC%88%98%EC%A7%80%ED%96%A5-)
+[객체지향](https://github.com/yjkwon07/Front-End/wiki#ch3-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-)
 __Thank you~~~ egoing~~~__
 
 ## CH1. Basic 👍 
